@@ -1,0 +1,6 @@
+{
+  "name": "SOAPS 'N SUDS",
+  "description": "Premium laundromat and laundry care services in Hunters Retreat, Gqeberha, Eastern Cape, South Africa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

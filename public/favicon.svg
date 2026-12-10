@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="crestBg" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DDF4F5" />
+      <stop offset="55%" stop-color="#E7F7F0" />
+      <stop offset="100%" stop-color="#EFE9FF" />
+    </linearGradient>
+    <linearGradient id="waveFill" x1="18" y1="32" x2="46" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#36BFC1" />
+      <stop offset="100%" stop-color="#6FE3E0" />
+    </linearGradient>
+  </defs>
+  <!-- Rounded Squircle Crest -->
+  <rect x="4" y="4" width="56" height="56" rx="18" fill="url(#crestBg)" stroke="#153B52" stroke-width="3.5" />
+  <!-- Top Control Bar Accent -->
+  <circle cx="16" cy="14" r="2.4" fill="#153B52" />
+  <circle cx="23" cy="14" r="2.4" fill="#36BFC1" />
+  <circle cx="46" cy="14" r="4.2" fill="#36BFC1" fill-opacity="0.85" />
+  <circle cx="44.7" cy="12.7" r="1.2" fill="#FFFFFF" />
+  <!-- Drum Window -->
+  <circle cx="32" cy="36" r="15.5" fill="#FFFFFF" stroke="#153B52" stroke-width="3.5" />
+  <!-- Turquoise Swirl Water -->
+  <path
+    d="M19.2 37.5C22.4 34.4 26.2 34.6 30.8 37.1C35.2 39.5 39.8 39.2 44.8 36.1C44.1 43.1 38.7 48.8 32 48.8C25.2 48.8 19.8 43.8 19.2 37.5Z"
+    fill="url(#waveFill)"
+  />
+  <!-- Suds Bubbles Inside Drum -->
+  <circle cx="26" cy="30" r="3" fill="#DDF4F5" stroke="#36BFC1" stroke-width="1.4" />
+  <circle cx="35.5" cy="27.5" r="2.1" fill="#EFE9FF" stroke="#36BFC1" stroke-width="1.2" />
+  <circle cx="39" cy="32.5" r="1.5" fill="#FFFFFF" />
+</svg>
